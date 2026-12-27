@@ -3,10 +3,10 @@
 **Classification:** Simulated training case | **Severity:** High | **Affected identity:** j.morgan | **Case date:** 2026-12-14 (UTC)
 
 ## Executive summary
-A deceptive mailbox-verification email was followed by a visit to a suspicious domain, failed authentication attempts, an MFA denial and a successful login from an unfamiliar IP and unknown device. Two confidential files were subsequently downloaded. The employee reported entering credentials and approving MFA under the belief that it was mailbox verification, and denied downloading the files. The correlated activity supports a high-confidence account compromise assessment and likely unauthorized disclosure.
+A deceptive mailbox-verification email was followed by a visit to a suspicious domain, failed authentication attempts, an MFA denial and a successful login from an unfamiliar IP and unknown device. Two confidential files were subsequently downloaded. The employee reported entering credentials and approving MFA under the belief that it was mailbox verification, and denied downloading client contracts. The correlated activity supports a high-confidence account compromise assessment and likely unauthorized disclosure.
 
 ## Methodology
-Correlate email, proxy, endpoint, authentication and cloud audit events with the employee statement using account, source IP, device and timestamps. Compare suspicious authentication against the normal corporate device. Separate observations from inferred attacker intent. This report is compiled from completed exercise notes; original logs are not currently available for re-verification.
+Correlate email, proxy, endpoint, authentication and cloud audit events with the employee statement using account, source IP, device and timestamps. Compare suspicious authentication against the normal corporate device. Separate observations from inferred attacker intent. This report is compiled from completed exercise notes and cross-checked against the six supplied synthetic evidence files.
 
 ## Findings
 - 09:03: mailbox verification email from support@northbridge-access.example.
@@ -30,4 +30,7 @@ High severity is justified by suspected compromise of a legitimate identity and 
 The analyst-designed rule requires three failed logins for one account within five minutes and at least one MFA denial. It would theoretically trigger at 09:17, two minutes before the suspicious success. Validate against actual telemetry before deployment; investigate other identities, audit token activity and determine data disclosure scope.
 
 ## Limitations
-Fictional AI-assisted case; no live response actions or SIEM deployment. Findings are based on exercise notes rather than newly inspected raw evidence. No attribution to a real actor. See [timeline](../timeline/incident-timeline.csv), [ATT&CK mapping](../mitre-attack/mapping.md) and [detection rule](../detection/authentication-rule.md).
+Fictional AI-assisted case; no live response actions or SIEM deployment. Findings were cross-checked against the supplied synthetic evidence; no live telemetry or independent forensic acquisition exists. No attribution to a real actor. See [timeline](../timeline/incident-timeline.csv), [ATT&CK mapping](../mitre-attack/mapping.md) and [detection rule](../detection/authentication-rule.md).
+
+## Scope and baseline
+The case opened at 10:15 UTC; the employee interview was recorded at 10:25. The normal 08:02 and 10:02 logins used NB-LT-024 and 10.20.1.24. The 08:45 project_notes.pdf download used that internal IP and is excluded from the suspicious byte total. Other users' activity does not establish compromise. The employee denied downloading contracts specifically; the statement does not explicitly deny downloading client_contacts.csv. See [source evidence](../evidence/).
