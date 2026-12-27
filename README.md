@@ -18,7 +18,7 @@ This project investigates a credential phishing attack against a fictional organ
 | Time to Account Compromise | 16 minutes |
 | Files Downloaded | 2 |
 | Potential Data Exfiltration | 18.645 MB |
-| Malware Detected | None |
+| Malware Detected | No detections in endpoint scan |
 
 ## Evidence Analyzed
 
@@ -48,15 +48,27 @@ The investigation identified a suspected phishing campaign that resulted in unau
 
 ## Tools and Frameworks
 
-- Microsoft Excel
+- CSV log analysis
 - MITRE ATT&CK
 - Incident Response Lifecycle
 - SIEM Detection Logic
 
 ## Project Status
 
-Investigation completed. Technical documentation in progress.
+Investigation and portfolio documentation completed. Detection validation was theoretical.
 
 ## Disclaimer
 
 This project is a fictional, AI-assisted cybersecurity training exercise. All evidence, identities, domains, and IP addresses are simulated. Detection rules were evaluated theoretically rather than deployed in a live SIEM environment.
+
+## Repository guide
+
+- [Incident report](reports/incident-report.md)
+- [Original synthetic evidence](evidence/)
+- [Reconstructed timeline](timeline/incident-timeline.csv)
+- [MITRE ATT&CK mapping](mitre-attack/mapping.md)
+- [IOC register](iocs/indicators.csv)
+- [Detection rule and validation](detection/authentication-rule.md)
+
+## Learning approach
+The learner examined six evidence sources, developed hypotheses, reconstructed the timeline, calculated data impact, selected ATT&CK techniques and designed and evaluated a detection rule through guided exercises. AI provided mentoring, feedback and assistance compiling the final documentation. No live systems were contacted.
