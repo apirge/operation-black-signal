@@ -1,0 +1,4 @@
+type,value,context
+ipv4,198.51.100.47,Suspicious authentication and cloud activity
+domain,northbridge-access.example,Suspected phishing destination
+email,support@northbridge-access.example,Suspected phishing sender
