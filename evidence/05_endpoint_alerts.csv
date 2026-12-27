@@ -1,0 +1,4 @@
+timestamp_utc,device,alert,severity,status
+2026-12-14T08:55:00Z,NB-LT-031,Antivirus definitions outdated,low,resolved
+2026-12-14T09:09:00Z,NB-LT-024,Newly observed web domain,medium,open
+2026-12-14T10:10:00Z,NB-LT-024,Malware scan completed no detections,informational,closed
