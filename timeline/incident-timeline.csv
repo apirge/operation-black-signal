@@ -1,0 +1,18 @@
+time_utc,source,event,assessment
+08:02,authentication,Normal login from 10.20.1.24 on NB-LT-024,Baseline
+08:45,cloud audit,project_notes.pdf downloaded from internal IP,Baseline
+09:03,email,Mailbox verification required delivered,Suspected phishing
+09:08,web proxy,northbridge-access.example allowed,Suspicious visit
+09:09,endpoint,Newly observed web domain,Medium open
+09:14,authentication,Failure MFA not requested,Suspicious IP
+09:15,authentication,Failure MFA not requested,Suspicious IP
+09:17,authentication,Failure MFA denied,Theoretical alert threshold
+09:19,authentication,Success MFA approved,Suspected compromise
+09:22,cloud audit,client_records listed,Discovery
+09:26,cloud audit,client_contacts.csv downloaded 245000 bytes,Potential disclosure
+09:29,cloud audit,contracts.zip downloaded 18400000 bytes,Potential disclosure
+09:31,cloud audit,finance_payroll denied,Attempted access
+10:02,authentication,Normal corporate device login,Baseline
+10:10,endpoint,Malware scan no detections,No malware detected
+10:15,case brief,Case opened,Investigation
+10:25,employee statement,Interview recorded,Corroboration
