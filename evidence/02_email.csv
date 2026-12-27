@@ -1,0 +1,4 @@
+timestamp_utc,sender,recipient,subject,delivery,link_domain
+2026-12-14T08:20:00Z,hr@northbridge.example,j.morgan,Holiday schedule,delivered,none
+2026-12-14T09:03:00Z,support@northbridge-access.example,j.morgan,Mailbox verification required,delivered,northbridge-access.example
+2026-12-14T09:05:00Z,a.chen@northbridge.example,j.morgan,Project update,delivered,none
