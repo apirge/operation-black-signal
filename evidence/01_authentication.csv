@@ -1,0 +1,11 @@
+timestamp_utc,user,source_ip,device,result,mfa
+2026-12-14T08:02:00Z,j.morgan,10.20.1.24,NB-LT-024,success,approved
+2026-12-14T08:05:00Z,a.chen,10.20.1.31,NB-LT-031,success,approved
+2026-12-14T08:12:00Z,s.patel,10.20.1.42,NB-LT-042,failure,not_requested
+2026-12-14T08:13:00Z,s.patel,10.20.1.42,NB-LT-042,success,approved
+2026-12-14T09:14:00Z,j.morgan,198.51.100.47,unknown,failure,not_requested
+2026-12-14T09:15:00Z,j.morgan,198.51.100.47,unknown,failure,not_requested
+2026-12-14T09:17:00Z,j.morgan,198.51.100.47,unknown,failure,denied
+2026-12-14T09:19:00Z,j.morgan,198.51.100.47,unknown,success,approved
+2026-12-14T09:24:00Z,a.chen,10.20.1.31,NB-LT-031,success,approved
+2026-12-14T10:02:00Z,j.morgan,10.20.1.24,NB-LT-024,success,approved
