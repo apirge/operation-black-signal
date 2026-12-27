@@ -1,0 +1,7 @@
+timestamp_utc,user,source_ip,action,object,result,bytes
+2026-12-14T08:45:00Z,j.morgan,10.20.1.24,download,project_notes.pdf,success,340000
+2026-12-14T09:22:00Z,j.morgan,198.51.100.47,list,client_records,success,0
+2026-12-14T09:26:00Z,j.morgan,198.51.100.47,download,client_contacts.csv,success,245000
+2026-12-14T09:29:00Z,j.morgan,198.51.100.47,download,contracts.zip,success,18400000
+2026-12-14T09:31:00Z,j.morgan,198.51.100.47,access,finance_payroll,denied,0
+2026-12-14T09:45:00Z,s.patel,10.20.1.42,download,team_schedule.pdf,success,120000
