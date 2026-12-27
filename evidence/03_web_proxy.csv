@@ -1,0 +1,4 @@
+timestamp_utc,device,user,destination,action
+2026-12-14T08:30:00Z,NB-LT-024,j.morgan,intranet.northbridge.example,allowed
+2026-12-14T09:08:00Z,NB-LT-024,j.morgan,northbridge-access.example,allowed
+2026-12-14T09:11:00Z,NB-LT-031,a.chen,docs.northbridge.example,allowed
